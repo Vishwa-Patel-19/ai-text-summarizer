@@ -1,0 +1,11 @@
+
+    ========================================
+            🧠 AI TEXT SUMMARIZER
+    ========================================
+    
+
+📥 Original Text: 
+i'm healthy. i'm wealthy. i'm in devine. everythings comes me in the perfect time. i'm good and rich girl. i'm so fine.
+
+📌 Summary: 
+i'm healthy. i'm wealthy. i'm in devine.
